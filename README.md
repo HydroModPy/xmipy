@@ -1,5 +1,7 @@
 # xmipy
 
+> **Maintained fork of [Deltares/xmipy](https://github.com/Deltares/xmipy) (CC0) within the [HydroModPy](https://github.com/HydroModPy) ecosystem.** Original authors credited upstream; this fork tracks `develop` and carries HydroModPy-specific changes on the `hydromodpy` branch.
+
 ![Continuous integration](https://github.com/Deltares/xmipy/workflows/Continuous%20integration/badge.svg)
 [![codecov](https://codecov.io/gh/Deltares/xmipy/branch/develop/graph/badge.svg)](https://codecov.io/gh/Deltares/xmipy)
 
